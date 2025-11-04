@@ -14,6 +14,7 @@ Welcome to the Hit-and-Run wiki!
  פלטפורמה":המשחק מיועד למחשב אישי עם תמיכה מהמקלדת וגם טלפון נייד "
 
 שימו כאן ציור-מסך המתאר את המשחק כפי שאתם רואים אותו בדמיון שלכם.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/03a12f92-63dc-4d13-b82f-9d9fba6bd32f" />
 
 ---
 
