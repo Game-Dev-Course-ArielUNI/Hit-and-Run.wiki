@@ -1,9 +1,10 @@
-Welcome to the Hit-and-Run wiki!
+
 
 <div dir='rtl' lang='he'>
 
 # hit & run
 
+# !HIT SMASH THEN RUUUUN
 
 
 ## מהות המשחק
